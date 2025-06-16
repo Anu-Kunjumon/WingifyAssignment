@@ -1,0 +1,40 @@
+2025-06-16 18:34:35,695 [main] INFO TestCases.IndexPageTest - Values passed - Execution Env: Local, OS : windows, Browser: chrome
+2025-06-16 18:34:39,595 [main] INFO TestCases.IndexPageTest - Config file loaded successfully from C:\Users\vishn\eclipse-workspace\WingifyAssignment\src\test\resources\config.properties
+2025-06-16 18:34:40,180 [main] INFO TestCases.IndexPageTest - =====Browser launched and navigated to URL: ===== https://arjitnigam.github.io/myDreams/
+2025-06-16 18:34:40,229 [main] INFO TestCases.IndexPageTest - Testcase started: loginTest
+2025-06-16 18:34:43,433 [main] INFO TestCases.IndexPageTest - Animation visible and after 3 secs it became invisible.
+2025-06-16 18:34:43,523 [main] INFO TestCases.IndexPageTest - Main Content is visible
+2025-06-16 18:34:44,231 [main] INFO TestCases.IndexPageTest - Number of new tabs opened is correct. Expected count:2
+Actual Count:2
+2025-06-16 18:34:44,231 [main] INFO TestCases.IndexPageTest - Tab URLs match. Expected URLs:[https://arjitnigam.github.io/myDreams/dreams-diary.html, https://arjitnigam.github.io/myDreams/dreams-total.html]
+Actual URLs:[https://arjitnigam.github.io/myDreams/dreams-diary.html, https://arjitnigam.github.io/myDreams/dreams-total.html]
+2025-06-16 18:34:44,381 [main] INFO TestCases.IndexPageTest - Switched to :Dreams Diary
+2025-06-16 18:34:44,426 [main] INFO TestCases.IndexPageTest - Dream entries row count:10
+2025-06-16 18:34:44,645 [main] INFO TestCases.IndexPageTest - Dream entry contains the values:[Bad, Good] only
+2025-06-16 18:34:45,716 [main] INFO TestCases.IndexPageTest - Dream entry contains values in all columns:[Flying over mountains, 1 day ago, Good, Lost in maze, 2 days ago, Bad, Flying over mountains, 3 days ago, Good, Winning lottery, 4 days ago, Good, Being late to exam, 5 days ago, Bad, Lost in maze, 6 days ago, Bad, Swimming with dolphins, 7 days ago, Good, Flying over mountains, 8 days ago, Good, Time travel adventure, 9 days ago, Good, Monster chase, 10 days ago, Bad]
+2025-06-16 18:34:46,610 [main] INFO TestCases.IndexPageTest - ExpectedDreamTypesAndCount:{Bad Dreams=4, Total Dreams=10, Recurring Dreams=2, Dreams This Week=7, Good Dreams=6}
+2025-06-16 18:34:46,813 [main] INFO TestCases.IndexPageTest - Switched to :Dreams Total
+2025-06-16 18:34:47,378 [main] INFO TestCases.IndexPageTest - ActualDreamTypesAndCount:{Bad Dreams=4, Total Dreams=10, Dreams This Week=7, Recurring Dreams=2, Good Dreams=6}
+2025-06-16 18:34:47,379 [main] INFO TestCases.IndexPageTest - Dream types and counts are same
+2025-06-16 18:34:47,655 [main] INFO TestCases.IndexPageTest - Test teardown completed and browser closed
+2025-06-16 18:34:47,656 [main] INFO TestCases.IndexPageTest - Driver instance set to null
+2025-06-16 18:35:59,096 [main] INFO TestCases.IndexPageTest - Values passed - Execution Env: Local, OS : windows, Browser: chrome
+2025-06-16 18:36:03,599 [main] INFO TestCases.IndexPageTest - Config file loaded successfully from C:\Users\vishn\eclipse-workspace\WingifyAssignment\src\test\resources\config.properties
+2025-06-16 18:36:03,939 [main] INFO TestCases.IndexPageTest - =====Browser launched and navigated to URL: ===== https://arjitnigam.github.io/myDreams/
+2025-06-16 18:36:03,990 [main] INFO TestCases.IndexPageTest - Testcase started: loginTest
+2025-06-16 18:36:07,211 [main] INFO TestCases.IndexPageTest - Animation visible and after 3 secs it became invisible.
+2025-06-16 18:36:07,285 [main] INFO TestCases.IndexPageTest - Main Content is visible
+2025-06-16 18:36:07,897 [main] INFO TestCases.IndexPageTest - Number of new tabs opened is correct. Expected count:2
+Actual Count:2
+2025-06-16 18:36:07,897 [main] INFO TestCases.IndexPageTest - Tab URLs match. Expected URLs:[https://arjitnigam.github.io/myDreams/dreams-diary.html, https://arjitnigam.github.io/myDreams/dreams-total.html]
+Actual URLs:[https://arjitnigam.github.io/myDreams/dreams-diary.html, https://arjitnigam.github.io/myDreams/dreams-total.html]
+2025-06-16 18:36:08,048 [main] INFO TestCases.IndexPageTest - Switched to :Dreams Diary
+2025-06-16 18:36:08,089 [main] INFO TestCases.IndexPageTest - Dream entries row count:10
+2025-06-16 18:36:08,321 [main] INFO TestCases.IndexPageTest - Dream entry contains the values:[Bad, Good] only
+2025-06-16 18:36:09,360 [main] INFO TestCases.IndexPageTest - Dream entry contains values in all columns:[Flying over mountains, 1 day ago, Good, Lost in maze, 2 days ago, Bad, Flying over mountains, 3 days ago, Good, Winning lottery, 4 days ago, Good, Being late to exam, 5 days ago, Bad, Lost in maze, 6 days ago, Bad, Swimming with dolphins, 7 days ago, Good, Flying over mountains, 8 days ago, Good, Time travel adventure, 9 days ago, Good, Monster chase, 10 days ago, Bad]
+2025-06-16 18:36:10,544 [main] INFO TestCases.IndexPageTest - ExpectedDreamTypesAndCount:{Bad Dreams=4, Total Dreams=10, Recurring Dreams=2, Dreams This Week=7, Good Dreams=6}
+2025-06-16 18:36:10,762 [main] INFO TestCases.IndexPageTest - Switched to :Dreams Total
+2025-06-16 18:36:11,364 [main] INFO TestCases.IndexPageTest - ActualDreamTypesAndCount:{Bad Dreams=4, Total Dreams=10, Dreams This Week=7, Recurring Dreams=2, Good Dreams=6}
+2025-06-16 18:36:11,364 [main] INFO TestCases.IndexPageTest - Dream types and counts are same
+2025-06-16 18:36:11,747 [main] INFO TestCases.IndexPageTest - Test teardown completed and browser closed
+2025-06-16 18:36:11,747 [main] INFO TestCases.IndexPageTest - Driver instance set to null
